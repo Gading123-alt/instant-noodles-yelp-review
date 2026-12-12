@@ -1,20 +1,21 @@
-#!/usr/bin/env python3
-"""Write a one-line Yelp review from an instant-noodle packet's point of view."""
+"""One-line Yelp review, spoken by the instant-noodle packet itself."""
 
 import os
 
-ENTRY = (
-    "★★☆☆☆ Fourth night this week he boils me perfectly al dente at "
-    "2:07 a.m. in the same unwashed pot, whispers 'last one, I swear' to my "
-    "steam; my other three stars are asleep, unlike him."
+REVIEW = (
+    "★★☆☆☆ I live in his EMERGENCY drawer, yet he declares an emergency "
+    "at 2:07 a.m. because his ex viewed his story — fourth 'emergency' since "
+    "Tuesday, and I'm the one who got boiled for it."
 )
 
 
 def main() -> None:
-    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(output_dir, exist_ok=True)
-    with open(os.path.join(output_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(ENTRY + "\n")
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    path = os.path.join(out_dir, "entry.txt")
+    with open(path, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(REVIEW + "\n")
+    os.chmod(path, 0o644)
 
 
 if __name__ == "__main__":
