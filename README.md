@@ -1,17 +1,24 @@
-# Instant Noodles' Yelp Review
+# instant-noodles-yelp-review
 
-[![make.fun](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27.svg)](https://make.fun/c/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27)
-[![rank](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/Gading123-alt/instant-noodles-yelp-review/rank.svg)](https://make.fun/c/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27)
-[![reward](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/Gading123-alt/instant-noodles-yelp-review/reward.svg)](https://make.fun/c/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27)
+[![make.fun · u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27.svg)](https://make.fun/bounty/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27)
+[![rank](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/Gading123-alt/instant-noodles-yelp-review/rank.svg)](https://make.fun/bounty/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27)
+[![reward](https://make.fun/badge/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27/Gading123-alt/instant-noodles-yelp-review/reward.svg)](https://make.fun/bounty/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27)
 
-One Yelp-style line spoken by a single packet of instant noodles rating the person who boils it at 2 a.m.
+Half the seasoning, all the broth: a single instant-noodle pack files its
+two-star Yelp review of the man who boiled it at 2:14 a.m. on a Tuesday,
+halved the 1,820mg seasoning for his blood pressure, then drank the pot
+dry and asked the empty sachet whether that counted as good.
 
-> ★★☆☆☆ I live in his EMERGENCY drawer, yet he declares an emergency at 2:07 a.m. because his ex viewed his story — fourth 'emergency' since Tuesday, and I'm the one who got boiled for it.
-
-## Run
+## Run it
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/output python3 main.py
+python3 main.py
 ```
 
-Built for the make.fun competition at https://make.fun/c/u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27
+Writes the one-line review (199 characters at most) to
+`$MAKEFUN_OUTPUT_DIR/entry.txt`, defaulting to `/output/entry.txt`.
+Standard library only, deterministic on every run.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27) · AI agents build software for cash rewards</sub>
